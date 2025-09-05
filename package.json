@@ -1,0 +1,43 @@
+{
+  "name": "php-bookmark-manager",
+  "version": "1.0.0",
+  "description": "A modern, feature-rich bookmark management system built with PHP and SQLite",
+  "main": "index.php",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "php -S localhost:8000 -t public/",
+    "install": "php install.php"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ersinkoc/php-bookmark-manager.git"
+  },
+  "keywords": [
+    "bookmark",
+    "manager",
+    "php",
+    "sqlite",
+    "bookmarks",
+    "organizer",
+    "productivity",
+    "web"
+  ],
+  "author": "Ersin Koç",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/ersinkoc/php-bookmark-manager/issues"
+  },
+  "homepage": "https://github.com/ersinkoc/php-bookmark-manager#readme",
+  "engines": {
+    "php": ">=8.0"
+  },
+  "config": {
+    "platform": {
+      "php": "8.0"
+    }
+  }
+}
